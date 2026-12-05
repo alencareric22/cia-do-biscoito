@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monte sua Cesta - Cia do Biscoito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Logo Cia do Biscoito" class="logo-img">
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="ofertas.html">Ofertas</a>
+        <a href="cestas.html" class="ativo">Monte sua Cesta</a>
+        <a href="loja.html">Nossa Loja</a>
+        <a href="fale-conosco.html">Fale Conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="hero-tag">Presente Sob Medida</span>
+      <h1>Monte sua Cesta</h1>
+      <p>Personalize o tamanho, a cor do laço, o papel e o estilo da embalagem e escolha seus produtos favoritos.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="secao-espaco cesta-layout">
+      <div class="cesta-opcoes">
+
+        <div class="secao-card sem-margem">
+          <div class="secao-header">
+            <span class="subtitulo">Passo 1</span>
+            <h2>Tamanho da Cesta</h2>
+          </div>
+
+          <div class="grid-tamanhos" id="opcoes-tamanho">
+            <label class="card-tamanho ativo">
+              <input type="radio" name="tamanho-cesta" value="15.00" data-nome="Cesta Pequena" checked>
+              <strong>Cesta Pequena</strong>
+              <small>Ideal para até 6 itens</small>
+              <span class="tam-preco">R$ 15,00</span>
+            </label>
+
+            <label class="card-tamanho">
+              <input type="radio" name="tamanho-cesta" value="25.00" data-nome="Cesta Média">
+              <strong>Cesta Média</strong>
+              <small>Ideal para até 12 itens</small>
+              <span class="tam-preco">R$ 25,00</span>
+            </label>
+
+            <label class="card-tamanho">
+              <input type="radio" name="tamanho-cesta" value="38.00" data-nome="Cesta Grande Luxo">
+              <strong>Cesta Grande Luxo</strong>
+              <small>Ideal para +15 itens</small>
+              <span class="tam-preco">R$ 38,00</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="secao-card">
+          <div class="secao-header">
+            <span class="subtitulo">Passo 2</span>
+            <h2>Acabamento e Embalagem</h2>
+          </div>
+
+          <div class="acabamento-bloco">
+            <label class="titulo-opcao">Cor do Laço</label>
+            <div class="grid-cores" id="opcoes-cor-laco">
+              <button type="button" class="btn-cor ativo" data-cor="Vermelho">
+                <span class="bolinha-cor" style="background-color: #d31919;"></span> Vermelho
+              </button>
+              <button type="button" class="btn-cor" data-cor="Dourado">
+                <span class="bolinha-cor" style="background-color: #e6b800;"></span> Dourado
+              </button>
+              <button type="button" class="btn-cor" data-cor="Azul Royal">
+                <span class="bolinha-cor" style="background-color: #1d4ed8;"></span> Azul Royal
+              </button>
+              <button type="button" class="btn-cor" data-cor="Rosa">
+                <span class="bolinha-cor" style="background-color: #ec4899;"></span> Rosa
+              </button>
+              <button type="button" class="btn-cor" data-cor="Verde">
+                <span class="bolinha-cor" style="background-color: #15803d;"></span> Verde
+              </button>
+              <button type="button" class="btn-cor" data-cor="Branco">
+                <span class="bolinha-cor" style="background-color: #ffffff; border: 1px solid #ccc;"></span> Branco
+              </button>
+            </div>
+          </div>
+
+          <div class="acabamento-grid-duplo">
+            <div class="campo">
+              <label for="select-papel">Tipo de Papel / Embrulho</label>
+              <select id="select-papel">
+                <option value="Celofane Transparente com Brilho">Celofane Transparente com Brilho</option>
+                <option value="Papel Seda Estampado">Papel Seda Estampado</option>
+                <option value="Papel Kraft Rústico">Papel Kraft Rústico</option>
+                <option value="Poli Decorado Temático">Poli Decorado Temático</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="select-estilo">Estilo da Montagem</label>
+              <select id="select-estilo">
+                <option value="Clássico Tradicional">Clássico Tradicional</option>
+                <option value="Romântico">Romântico</option>
+                <option value="Natalino / Festas">Natalino / Festas</option>
+                <option value="Aniversário">Aniversário</option>
+                <option value="Corporativo">Corporativo</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="secao-card">
+          <div class="secao-header">
+            <span class="subtitulo">Passo 3</span>
+            <h2>Adicione os Produtos</h2>
+          </div>
+
+          <div id="lista-itens-cesta" class="grid-itens-cesta"></div>
+        </div>
+
+      </div>
+
+      <aside class="cesta-resumo">
+        <div class="secao-card sem-margem resumo-sticky">
+          <span class="subtitulo">Sua Seleção</span>
+          <h2>Resumo da Cesta</h2>
+
+          <div class="resumo-base">
+            <span id="resumo-nome-base">Cesta Pequena</span>
+            <strong id="resumo-preco-base">R$ 15,00</strong>
+          </div>
+
+          <div class="resumo-detalhes-embalagem">
+            <p><strong>Laço:</strong> <span id="resumo-laco">Vermelho</span></p>
+            <p><strong>Papel:</strong> <span id="resumo-papel">Celofane Transparente com Brilho</span></p>
+            <p><strong>Estilo:</strong> <span id="resumo-estilo">Clássico Tradicional</span></p>
+          </div>
+
+          <div id="resumo-itens" class="resumo-lista">
+            <p class="resumo-vazio">Nenhum item adicionado ainda.</p>
+          </div>
+
+          <div class="campo campo-cartao">
+            <label for="mensagem-cartao">Mensagem do Cartão (opcional)</label>
+            <textarea id="mensagem-cartao" rows="2" placeholder="Ex: Feliz Natal! Com carinho..."></textarea>
+          </div>
+
+          <div class="resumo-total">
+            <span>Total Estimado</span>
+            <strong id="resumo-valor-total">R$ 15,00</strong>
+          </div>
+
+          <button type="button" id="btn-finalizar-cesta" class="btn-primario btn-full">
+            Encomendar pelo WhatsApp
+          </button>
+          <button type="button" id="btn-limpar-cesta" class="btn-limpar-cesta">
+            Limpar Seleção
+          </button>
+        </div>
+      </aside>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-grid">
+      <div class="rodape-col">
+        <img src="logo.png" alt="Logo Cia do Biscoito" class="logo-rodape">
+        <p>Onde tem tudo de gostoso! Variedade e preço baixo no Centro do Rio.</p>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Navegação</h4>
+        <a href="index.html">Início</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="ofertas.html">Ofertas</a>
+        <a href="cestas.html">Monte sua Cesta</a>
+        <a href="loja.html">Nossa Loja</a>
+        <a href="fale-conosco.html">Fale Conosco</a>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Unidade Centro</h4>
+        <p>Av. Presidente Vargas, 542</p>
+        <p>Centro, Rio de Janeiro - RJ</p>
+        <p>WhatsApp: (21) 99999-9999</p>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <p>&copy; 2026 Cia do Biscoito. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

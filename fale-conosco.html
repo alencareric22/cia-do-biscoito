@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fale Conosco - Cia do Biscoito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Logo Cia do Biscoito" class="logo-img">
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="ofertas.html">Ofertas</a>
+        <a href="cestas.html">Monte sua Cesta</a>
+        <a href="loja.html">Nossa Loja</a>
+        <a href="fale-conosco.html" class="ativo">Fale Conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <span class="hero-tag">Atendimento</span>
+      <h1>Fale Conosco</h1>
+      <p>Tire dúvidas, consulte disponibilidade de produtos ou faça sua encomenda.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="secao-espaco contato-grid">
+      <div class="contato-canais">
+        <div class="canal-card">
+          <div>
+            <h3>WhatsApp da Loja</h3>
+            <p>(21) 99999-9999</p>
+            <small>Atendimento rápido em horário comercial</small>
+          </div>
+        </div>
+
+        <div class="canal-card">
+          <div>
+            <h3>Endereço</h3>
+            <p>Av. Presidente Vargas, 542</p>
+            <small>Centro, Rio de Janeiro - RJ</small>
+          </div>
+        </div>
+
+        <div class="canal-card">
+          <div>
+            <h3>Horário de Funcionamento</h3>
+            <p>Seg a Sex: 07h às 19h</p>
+            <small>Sábado: 08h às 18h | Dom: Fechado</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="secao-card sem-margem">
+        <h2>Envie sua Mensagem</h2>
+        <p class="texto-apoio">Preencha os campos abaixo e nossa equipe responderá o mais rápido possível.</p>
+
+        <form id="form-contato" class="form-contato">
+          <div class="campo">
+            <label for="contato-nome">Seu Nome</label>
+            <input type="text" id="contato-nome" placeholder="Digite seu nome completo" required>
+          </div>
+
+          <div class="form-linha">
+            <div class="campo">
+              <label for="contato-telefone">WhatsApp</label>
+              <input type="text" id="contato-telefone" placeholder="(21) 99999-9999" required>
+            </div>
+
+            <div class="campo">
+              <label for="contato-assunto">Assunto</label>
+              <select id="contato-assunto">
+                <option value="duvida">Dúvida sobre produtos</option>
+                <option value="cesta">Encomenda de cesta</option>
+                <option value="elogio">Sugestão ou Elogio</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="contato-mensagem">Mensagem</label>
+            <textarea id="contato-mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primario">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-grid">
+      <div class="rodape-col">
+        <img src="logo.png" alt="Logo Cia do Biscoito" class="logo-rodape">
+        <p>Onde tem tudo de gostoso! Variedade e preço baixo no Centro do Rio.</p>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Navegação</h4>
+        <a href="index.html">Início</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="ofertas.html">Ofertas</a>
+        <a href="cestas.html">Monte sua Cesta</a>
+        <a href="loja.html">Nossa Loja</a>
+        <a href="fale-conosco.html">Fale Conosco</a>
+      </div>
+
+      <div class="rodape-col">
+        <h4>Unidade Centro</h4>
+        <p>Av. Presidente Vargas, 542</p>
+        <p>Centro, Rio de Janeiro - RJ</p>
+        <p>WhatsApp: (21) 99999-9999</p>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <p>&copy; 2026 Cia do Biscoito. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
